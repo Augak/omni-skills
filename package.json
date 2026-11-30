@@ -1,0 +1,8 @@
+{
+  "name": "omni-skills",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Portable agent skill format and dependency-free CLI",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node bin/omni-skills.mjs", "test": "node --test" }
+}
