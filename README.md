@@ -1,3 +1,11 @@
+![OMNI SKILLS project banner](docs/presentation-banner.svg)
+
+> A small CLI for working with skill directories.
+
+**Technology:** Node.js • Agent skills.
+
+---
+
 # Omni Skills
 
 Omni Skills is a small, open specification and command-line utility for organizing portable agent skills in a predictable folder structure.
